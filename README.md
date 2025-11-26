@@ -54,5 +54,6 @@ Me gusta simplificar procesos, automatizar tareas repetitivas y crear reportes q
 
 ## 📩 Contacto
 Correo: marcosadaro@hotmail.com 
-LinkedIn: marcosadaro05
+### 📎 LinkedIn
+https://www.linkedin.com/in/marcosadaro05/
 
